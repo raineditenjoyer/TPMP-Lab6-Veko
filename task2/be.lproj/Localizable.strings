@@ -1,0 +1,11 @@
+"screen_title" = "Надвор'е ў горадзе";
+"cities_hint" = "Гарады: Vilnius, Kaunas, Warsaw, Krakow, Riga, Daugavpils";
+"city_placeholder" = "Назва горада (лацінка)";
+"refresh" = "Паказаць";
+"temperature_empty" = "— °C";
+"temperature_format" = "%ld °C";
+"country_empty" = "Краіна";
+"unknown_city" = "Горад не знойдзены";
+"country_lithuania" = "Літва";
+"country_poland" = "Польшча";
+"country_latvia" = "Латвія";

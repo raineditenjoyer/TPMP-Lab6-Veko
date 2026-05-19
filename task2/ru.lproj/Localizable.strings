@@ -1,0 +1,11 @@
+"screen_title" = "Погода в городе";
+"cities_hint" = "Города: Vilnius, Kaunas, Warsaw, Krakow, Riga, Daugavpils";
+"city_placeholder" = "Название города (латиницей)";
+"refresh" = "Показать";
+"temperature_empty" = "— °C";
+"temperature_format" = "%ld °C";
+"country_empty" = "Страна";
+"unknown_city" = "Город не найден";
+"country_lithuania" = "Литва";
+"country_poland" = "Польша";
+"country_latvia" = "Латвия";

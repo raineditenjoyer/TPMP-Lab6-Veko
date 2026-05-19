@@ -1,0 +1,11 @@
+"screen_title" = "City weather";
+"cities_hint" = "Cities: Vilnius, Kaunas, Warsaw, Krakow, Riga, Daugavpils";
+"city_placeholder" = "City name (Latin)";
+"refresh" = "Show";
+"temperature_empty" = "— °C";
+"temperature_format" = "%ld °C";
+"country_empty" = "Country";
+"unknown_city" = "Unknown city";
+"country_lithuania" = "Lithuania";
+"country_poland" = "Poland";
+"country_latvia" = "Latvia";
