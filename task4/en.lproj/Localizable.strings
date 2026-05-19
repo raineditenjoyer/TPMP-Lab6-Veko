@@ -1,0 +1,4 @@
+"title_bullseye" = "SwiftUI Tutorial";
+"move_slider" = "Move the slider closer to the target.";
+"check" = "Check";
+"result_format" = "Your guess: %d points: %d";
